@@ -26,6 +26,7 @@
         <activity android:name=".TimerActivity" />
         <activity android:name=".AppSelectActivity" />
         <activity android:name=".BlockActivity" />
+        <activity android:name=".StudyProofActivity" />
 
         <service
             android:name=".BlockerService"

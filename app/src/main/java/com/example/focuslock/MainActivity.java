@@ -18,6 +18,8 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(new Intent(this, TimerActivity.class)));
         findViewById(R.id.btnApps).setOnClickListener(v ->
                 startActivity(new Intent(this, AppSelectActivity.class)));
+        findViewById(R.id.btnProof).setOnClickListener(v ->
+                startActivity(new Intent(this, StudyProofActivity.class)));
     }
 
     @Override
