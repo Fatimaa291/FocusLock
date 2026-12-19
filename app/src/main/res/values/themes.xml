@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.FocusLock" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.FocusLock" parent="Base.Theme.FocusLock" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0F172A</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.FocusLock</item>
+    </style>
+</resources>
