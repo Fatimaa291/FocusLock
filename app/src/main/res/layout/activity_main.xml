@@ -96,6 +96,14 @@
             android:text="Start Focus"
             android:textColor="#0F172A"
             android:textSize="18sp" />
+        <Button
+            android:id="@+id/btnBadges"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#1E293B"
+            android:text="Level and Badges"
+            android:textColor="#FFFFFF" />
 
         <Button
             android:id="@+id/btnProof"

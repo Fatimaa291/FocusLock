@@ -16,10 +16,12 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
         findViewById(R.id.btnStart).setOnClickListener(v ->
                 startActivity(new Intent(this, TimerActivity.class)));
-        findViewById(R.id.btnApps).setOnClickListener(v ->
-                startActivity(new Intent(this, AppSelectActivity.class)));
+        findViewById(R.id.btnBadges).setOnClickListener(v ->
+                startActivity(new Intent(this, BadgesActivity.class)));
         findViewById(R.id.btnProof).setOnClickListener(v ->
                 startActivity(new Intent(this, StudyProofActivity.class)));
+        findViewById(R.id.btnApps).setOnClickListener(v ->
+                startActivity(new Intent(this, AppSelectActivity.class)));
     }
 
     @Override

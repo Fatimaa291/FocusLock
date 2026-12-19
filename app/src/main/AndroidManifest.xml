@@ -27,6 +27,7 @@
         <activity android:name=".AppSelectActivity" />
         <activity android:name=".BlockActivity" />
         <activity android:name=".StudyProofActivity" />
+        <activity android:name=".BadgesActivity" />
 
         <service
             android:name=".BlockerService"
