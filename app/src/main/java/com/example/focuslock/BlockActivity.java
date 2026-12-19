@@ -27,7 +27,7 @@ public class BlockActivity extends AppCompatActivity {
         home.setText("Back to studying");
         home.setOnClickListener(v -> {
             startActivity(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME));
-            finish();
+            finishAndRemoveTask();
         });
         root.addView(home);
         setContentView(root);

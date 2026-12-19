@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">FocusLock</string>
+    <string name="blocker_desc">FocusLock blocks distracting apps during your study session. It only reads which app is open.</string>
 </resources>
